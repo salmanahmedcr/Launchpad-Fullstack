@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="LaunchPad is a small full-stack project tracker built with Express and JavaScript.">
+    <title>LaunchPad Full-Stack App</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Full-stack tracker</p>
+          <h1>LaunchPad</h1>
+          <p>Plan, ship, and review client projects from one compact workspace.</p>
+        </div>
+        <div class="summary" id="summary"></div>
+      </header>
+
+      <section class="workspace">
+        <form id="project-form" class="panel form-panel">
+          <h2>Add Project</h2>
+          <label>
+            Project name
+            <input name="name" type="text" placeholder="Marketing Site" required>
+          </label>
+          <label>
+            Owner
+            <input name="owner" type="text" placeholder="Salman" required>
+          </label>
+          <label>
+            Deadline
+            <input name="deadline" type="date">
+          </label>
+          <button type="submit">Create Project</button>
+        </form>
+
+        <section class="panel project-panel" aria-labelledby="project-title">
+          <div class="panel-head">
+            <h2 id="project-title">Projects</h2>
+            <button class="ghost" id="refresh" type="button">Refresh</button>
+          </div>
+          <div id="projects" class="project-list" aria-live="polite"></div>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
+

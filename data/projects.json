@@ -1,0 +1,24 @@
+[
+  {
+    "id": "project-1",
+    "name": "Website Relaunch",
+    "owner": "Ayesha",
+    "status": "Planning",
+    "deadline": "2026-07-15"
+  },
+  {
+    "id": "project-2",
+    "name": "Client Portal MVP",
+    "owner": "Salman",
+    "status": "Building",
+    "deadline": "2026-08-02"
+  },
+  {
+    "id": "project-3",
+    "name": "SEO Cleanup Sprint",
+    "owner": "Hamza",
+    "status": "Review",
+    "deadline": "2026-06-30"
+  }
+]
+
